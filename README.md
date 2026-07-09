@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineer** with **4 years of experience** specializing in **backend engineering**, **cloud-native systems**, and **distributed application development**. I design and build scalable, fault-tolerant APIs and infrastructure that power real-world systems at scale.
+I'm a **Software Engineer** with **3 years of experience** specializing in **backend engineering**, **cloud-native systems**, and **distributed application development**. I design and build scalable, fault-tolerant APIs and infrastructure that power real-world systems at scale.
 
 I'm passionate about **system design**, **cloud architecture**, and engineering solutions that are both performant and maintainable. Whether it's optimizing a database query or orchestrating containers in Kubernetes, I care deeply about building things the right way.
 
